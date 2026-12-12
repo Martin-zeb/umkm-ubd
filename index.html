@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMKM.UBD - Marketplace UMKM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">UMKM<span>UBD.</span></div>
+        <div class="header-right">
+            <span>🛒 <b id="cart-count">0</b></span>
+            <span>👤</span>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div>
+            <p class="tagline">Dukung Produk Lokal!</p>
+            <h1>Belanja Produk UMKM UBD</h1>
+            <p>Temukan produk lokal berkualitas dengan mudah.</p>
+        </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+        <input
+            type="text"
+            id="search"
+            placeholder="Cari produk UMKM..."
+        >
+        <button onclick="searchProducts()">Cari</button>
+    </section>
+
+    <!-- CATEGORY -->
+    <section class="container">
+        <h2>Kategori Produk</h2>
+        <div class="categories">
+            <button onclick="filterCategory('Semua')">Semua</button>
+            <button onclick="filterCategory('Makanan')">🍜 Makanan</button>
+            <button onclick="filterCategory('Minuman')">🥤 Minuman</button>
+            <button onclick="filterCategory('Fashion')">👕 Fashion</button>
+            <button onclick="filterCategory('Kerajinan')">🎨 Kerajinan</button>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Produk UMKM Pilihan</h2>
+            <span>Produk Lokal Indonesia</span>
+        </div>
+
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <!-- CART -->
+    <section class="container cart-section">
+        <h2>🛒 Keranjang Belanja</h2>
+        <div id="cart-list">
+            Keranjang masih kosong.
+        </div>
+        <h3 id="total">Total: Rp0</h3>
+        <button class="checkout" onclick="checkout()">
+            Buat Pesanan
+        </button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>UMKM.UBD</h3>
+        <p>Mendukung UMKM lokal untuk berkembang secara digital.</p>
+        <p>© 2026 UMKM.UBD</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
